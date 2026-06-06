@@ -1,0 +1,499 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C1F9F0477EE718C023B6BBB /* Phrase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7346F8631CEE3CDA3EC3F5F /* Phrase.swift */; };
+		380B3442F197CC99D37948EF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7746904D69C33EF8FF78E628 /* ContentView.swift */; };
+		387284F55EA3251EEF141249 /* StreakAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02E89A99E97A52777DCE609D /* StreakAttributes.swift */; };
+		3D660F7D144153B7396E1505 /* ParrotWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E6D57AE3CD28F5505CB63837 /* ParrotWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5ED54DEEC3A1B736A40A0BF7 /* ReviewSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56C08954D8C5B79DC7D29849 /* ReviewSessionView.swift */; };
+		A710F90192AC912D271F6342 /* PhraseStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B41B0BB5EEF7A8C4159ED321 /* PhraseStore.swift */; };
+		AAB0A1C644535B4965C4E5CD /* Phrase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7346F8631CEE3CDA3EC3F5F /* Phrase.swift */; };
+		AC9C89AB7D144467ECC5C149 /* PhraseStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B41B0BB5EEF7A8C4159ED321 /* PhraseStore.swift */; };
+		DA1CAD10984870DE0A5B3E37 /* PronunciationDrillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4CD91FB7169462ECA14F048 /* PronunciationDrillView.swift */; };
+		DA53971A28383A3B5FF8B6A3 /* ParrotWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AD139CD24AB0824171030D3 /* ParrotWidget.swift */; };
+		DC2607EF20AB92359FED7AC9 /* PronunciationScorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 644DD50A10622C49733A26D7 /* PronunciationScorer.swift */; };
+		DD6083569FB6B9C7DA6D7A8C /* AudioReviewEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0DA37B6CDFE5D8A00F6B8A /* AudioReviewEngine.swift */; };
+		ED72846975B0D0E59A9AAB48 /* ParrotCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94F63363B13F10D2E407CDE0 /* ParrotCompanionApp.swift */; };
+		FD758CA1416539EBF881CF68 /* StreakAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02E89A99E97A52777DCE609D /* StreakAttributes.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		86EDBB6EB8E62C2A586927F9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6853C5C9690E35355E8FFA1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 87BBAFDFF9D5EF458DFC6F6F;
+			remoteInfo = ParrotWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4D5BC11C9C35B2186FA23F48 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3D660F7D144153B7396E1505 /* ParrotWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02E89A99E97A52777DCE609D /* StreakAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakAttributes.swift; sourceTree = "<group>"; };
+		32CC0CD4630AE85BD237F07F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		56C08954D8C5B79DC7D29849 /* ReviewSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewSessionView.swift; sourceTree = "<group>"; };
+		6373BB82BBC3ABDC94F8112B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		644DD50A10622C49733A26D7 /* PronunciationScorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PronunciationScorer.swift; sourceTree = "<group>"; };
+		7746904D69C33EF8FF78E628 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8AD139CD24AB0824171030D3 /* ParrotWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParrotWidget.swift; sourceTree = "<group>"; };
+		94F63363B13F10D2E407CDE0 /* ParrotCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParrotCompanionApp.swift; sourceTree = "<group>"; };
+		A4CD91FB7169462ECA14F048 /* PronunciationDrillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PronunciationDrillView.swift; sourceTree = "<group>"; };
+		B41B0BB5EEF7A8C4159ED321 /* PhraseStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseStore.swift; sourceTree = "<group>"; };
+		B7346F8631CEE3CDA3EC3F5F /* Phrase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Phrase.swift; sourceTree = "<group>"; };
+		C3D6F5AAF0AC019F2A604A5A /* ParrotCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ParrotCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8D58BD8F59430FA1B159D05 /* ParrotWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ParrotWidget.entitlements; sourceTree = "<group>"; };
+		E49CE9A6AF9B03BB98AD6E1E /* ParrotCompanion.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ParrotCompanion.entitlements; sourceTree = "<group>"; };
+		E6D57AE3CD28F5505CB63837 /* ParrotWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ParrotWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE0DA37B6CDFE5D8A00F6B8A /* AudioReviewEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioReviewEngine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3D239F1421D42D046E3890D1 /* ParrotWidget */ = {
+			isa = PBXGroup;
+			children = (
+				32CC0CD4630AE85BD237F07F /* Info.plist */,
+				D8D58BD8F59430FA1B159D05 /* ParrotWidget.entitlements */,
+				8AD139CD24AB0824171030D3 /* ParrotWidget.swift */,
+			);
+			path = ParrotWidget;
+			sourceTree = "<group>";
+		};
+		5FBE191901580445252A9CBB /* ParrotCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				6373BB82BBC3ABDC94F8112B /* Info.plist */,
+				E49CE9A6AF9B03BB98AD6E1E /* ParrotCompanion.entitlements */,
+				94F63363B13F10D2E407CDE0 /* ParrotCompanionApp.swift */,
+				DF69833F1EF944D525CA5477 /* Audio */,
+				B5ABCCBD6DB7DC03876D0375 /* Models */,
+				C4337EC587CC040DEC31B4F3 /* Views */,
+			);
+			path = ParrotCompanion;
+			sourceTree = "<group>";
+		};
+		7A66933C85F0B2897C3E8D83 = {
+			isa = PBXGroup;
+			children = (
+				5FBE191901580445252A9CBB /* ParrotCompanion */,
+				F96D31AAF6ACD71816BE0C57 /* ParrotLiveActivity */,
+				3D239F1421D42D046E3890D1 /* ParrotWidget */,
+				E4228118B219CB897341C046 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B5ABCCBD6DB7DC03876D0375 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B7346F8631CEE3CDA3EC3F5F /* Phrase.swift */,
+				B41B0BB5EEF7A8C4159ED321 /* PhraseStore.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C4337EC587CC040DEC31B4F3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7746904D69C33EF8FF78E628 /* ContentView.swift */,
+				A4CD91FB7169462ECA14F048 /* PronunciationDrillView.swift */,
+				56C08954D8C5B79DC7D29849 /* ReviewSessionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DF69833F1EF944D525CA5477 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				EE0DA37B6CDFE5D8A00F6B8A /* AudioReviewEngine.swift */,
+				644DD50A10622C49733A26D7 /* PronunciationScorer.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		E4228118B219CB897341C046 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C3D6F5AAF0AC019F2A604A5A /* ParrotCompanion.app */,
+				E6D57AE3CD28F5505CB63837 /* ParrotWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F96D31AAF6ACD71816BE0C57 /* ParrotLiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				02E89A99E97A52777DCE609D /* StreakAttributes.swift */,
+			);
+			path = ParrotLiveActivity;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		87BBAFDFF9D5EF458DFC6F6F /* ParrotWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE465755CD4928C54D0B8A55 /* Build configuration list for PBXNativeTarget "ParrotWidget" */;
+			buildPhases = (
+				E2601DED66487E3D890790B0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ParrotWidget;
+			packageProductDependencies = (
+			);
+			productName = ParrotWidget;
+			productReference = E6D57AE3CD28F5505CB63837 /* ParrotWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AD08D26594A70C5231BA106A /* ParrotCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21149C79A94B95AA557E7F4F /* Build configuration list for PBXNativeTarget "ParrotCompanion" */;
+			buildPhases = (
+				5AB996BCF982D90D69B0677C /* Sources */,
+				4D5BC11C9C35B2186FA23F48 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				662B2B0CD07E4A6568004712 /* PBXTargetDependency */,
+			);
+			name = ParrotCompanion;
+			packageProductDependencies = (
+			);
+			productName = ParrotCompanion;
+			productReference = C3D6F5AAF0AC019F2A604A5A /* ParrotCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F6853C5C9690E35355E8FFA1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					87BBAFDFF9D5EF458DFC6F6F = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					AD08D26594A70C5231BA106A = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9FDF763D5FDBCCB811941AAC /* Build configuration list for PBXProject "ParrotCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7A66933C85F0B2897C3E8D83;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AD08D26594A70C5231BA106A /* ParrotCompanion */,
+				87BBAFDFF9D5EF458DFC6F6F /* ParrotWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5AB996BCF982D90D69B0677C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD6083569FB6B9C7DA6D7A8C /* AudioReviewEngine.swift in Sources */,
+				380B3442F197CC99D37948EF /* ContentView.swift in Sources */,
+				ED72846975B0D0E59A9AAB48 /* ParrotCompanionApp.swift in Sources */,
+				AAB0A1C644535B4965C4E5CD /* Phrase.swift in Sources */,
+				A710F90192AC912D271F6342 /* PhraseStore.swift in Sources */,
+				DA1CAD10984870DE0A5B3E37 /* PronunciationDrillView.swift in Sources */,
+				DC2607EF20AB92359FED7AC9 /* PronunciationScorer.swift in Sources */,
+				5ED54DEEC3A1B736A40A0BF7 /* ReviewSessionView.swift in Sources */,
+				FD758CA1416539EBF881CF68 /* StreakAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2601DED66487E3D890790B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA53971A28383A3B5FF8B6A3 /* ParrotWidget.swift in Sources */,
+				1C1F9F0477EE718C023B6BBB /* Phrase.swift in Sources */,
+				AC9C89AB7D144467ECC5C149 /* PhraseStore.swift in Sources */,
+				387284F55EA3251EEF141249 /* StreakAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		662B2B0CD07E4A6568004712 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 87BBAFDFF9D5EF458DFC6F6F /* ParrotWidget */;
+			targetProxy = 86EDBB6EB8E62C2A586927F9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		04EECB924500AC060872D9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ParrotCompanion/ParrotCompanion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = ParrotCompanion/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.parrotcompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		34293DB2037AD23B6D648763 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ParrotWidget/ParrotWidget.entitlements;
+				INFOPLIST_FILE = ParrotWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.parrotcompanion.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		93AB8D34B5544DF4C6909BB8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ParrotWidget/ParrotWidget.entitlements;
+				INFOPLIST_FILE = ParrotWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.parrotcompanion.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9EE62AA0CBE57A2A41FA47F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A6E68697F766094DF9E2CBFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		D37EDD0B00383815A8FD27EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ParrotCompanion/ParrotCompanion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = ParrotCompanion/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.parrotcompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		21149C79A94B95AA557E7F4F /* Build configuration list for PBXNativeTarget "ParrotCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04EECB924500AC060872D9CD /* Debug */,
+				D37EDD0B00383815A8FD27EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9FDF763D5FDBCCB811941AAC /* Build configuration list for PBXProject "ParrotCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9EE62AA0CBE57A2A41FA47F9 /* Debug */,
+				A6E68697F766094DF9E2CBFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DE465755CD4928C54D0B8A55 /* Build configuration list for PBXNativeTarget "ParrotWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				93AB8D34B5544DF4C6909BB8 /* Debug */,
+				34293DB2037AD23B6D648763 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F6853C5C9690E35355E8FFA1 /* Project object */;
+}
